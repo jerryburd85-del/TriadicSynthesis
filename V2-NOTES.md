@@ -8,7 +8,8 @@ Triadic Synthesis is a small protocol for keeping a multi-voice system
 in balance without a controller. Eight dimensions, split 3:3:2 across
 three subspaces with a fourth grounding reference. No dimension is ever
 allowed to reach zero. Nothing is averaged away. Nobody overwrites
-anybody. The whole state is nine numbers, it runs on anything, and it
+anybody. The whole state is nine numbers, the reference code is
+standard-library Python with nothing else needed, and the design
 needs no network.
 
 The design rules, in the author's words:
