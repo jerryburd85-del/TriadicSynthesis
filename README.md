@@ -1,2 +1,0 @@
-# TriadicSynthesis
-Triadic Computation
